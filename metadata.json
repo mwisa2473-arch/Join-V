@@ -1,0 +1,6 @@
+{
+  "name": "Butembo Connect",
+  "description": "Community marketplace, messaging, local services, jobs, housing, and transport hub for Butembo, DRC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

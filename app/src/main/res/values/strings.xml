@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Butembo Connect</string>
+    <string name="city_butembo">Butembo, DRC</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_discussions">Discussions</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_profile">Profile</string>
+</resources>
